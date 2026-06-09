@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "My First Post",
+      "datetime": "July 01, 2021 11:17:36 AM",
+      "body": "Made a video about Tesla Q1 results"
+    },
+    {
+      "id": 4,
+      "title": "Happy Morning",
+      "datetime": "June 07, 2026 9:15:54 PM",
+      "body": "Happy Life yah"
+    },
+    {
+      "id": 5,
+      "title": "My 6th post",
+      "datetime": "June 09, 2026 6:48:07 PM",
+      "body": "Always Special"
+    }
+  ]
+}
